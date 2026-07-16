@@ -1,0 +1,12 @@
+.hero { padding: 24rpx 8rpx 52rpx; }
+.eyebrow { display: block; color: #c56b45; font-size: 26rpx; }
+.title { display: block; margin-top: 20rpx; font-size: 64rpx; font-weight: 700; letter-spacing: 4rpx; }
+.subtitle { display: block; margin: 18rpx 0 34rpx; color: #8a8178; font-size: 28rpx; }
+.role-button { font-size: 30rpx; line-height: 92rpx; height: 92rpx; }
+.section-title { margin: 18rpx 0; font-size: 34rpx; font-weight: 600; }
+.service-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 22rpx; }
+.service-card { min-height: 190rpx; padding: 28rpx; border-radius: 26rpx; box-sizing: border-box; }
+.elder { background: #ffe6da; }.pet { background: #e6f3e7; }.home { background: #fff0c9; }.errand { background: #e7edff; }
+.icon, .service-name, .service-desc { display: block; }
+.icon { font-size: 44rpx; }.service-name { margin-top: 20rpx; font-size: 31rpx; font-weight: 600; }.service-desc { margin-top: 10rpx; color: #756b63; font-size: 23rpx; }
+.trust-note { margin-top: 46rpx; color: #9b8d82; text-align: center; font-size: 24rpx; }

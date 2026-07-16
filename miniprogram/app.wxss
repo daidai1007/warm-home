@@ -1,0 +1,14 @@
+page {
+  background: #fff9f1;
+  color: #342d28;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+
+.page {
+  box-sizing: border-box;
+  min-height: 100vh;
+  padding: 40rpx 32rpx 48rpx;
+}
+
+.muted { color: #8a8178; }
+.primary-button { background: #d96c3b; color: #fff; border-radius: 48rpx; }

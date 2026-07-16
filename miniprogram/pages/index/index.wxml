@@ -1,0 +1,20 @@
+<view class="page index-page">
+  <view class="hero">
+    <text class="eyebrow">社区互助 · 温暖到家</text>
+    <text class="title">暖心家服务</text>
+    <text class="subtitle">让帮助触手可及，让陪伴不再遥远</text>
+    <button class="primary-button role-button" bindtap="chooseRole">
+      {{roleLabel ? '当前身份：' + roleLabel + ' · 管理家庭成员' : '添加家庭成员'}}
+    </button>
+  </view>
+
+  <view class="section-title">你可以在这里获得帮助</view>
+  <view class="service-grid">
+    <view class="service-card elder"><text class="icon">❤️</text><text class="service-name">养老陪护</text><text class="service-desc">陪聊 · 陪诊 · 散步</text></view>
+    <view class="service-card pet"><text class="icon">🐾</text><text class="service-name">宠物照护</text><text class="service-desc">喂猫 · 遛狗 · 清洁</text></view>
+    <view class="service-card home"><text class="icon">🍳</text><text class="service-name">家庭服务</text><text class="service-desc">做菜 · 家务 · 买菜</text></view>
+    <view class="service-card errand"><text class="icon">📦</text><text class="service-name">社区跑腿</text><text class="service-desc">代拿快递 · 代购</text></view>
+  </view>
+
+  <view class="trust-note"><text>邻里互助，从一次靠谱的帮助开始</text></view>
+</view>

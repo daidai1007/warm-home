@@ -1,0 +1,14 @@
+{
+  "dev": {
+    "envId": "REPLACE_WITH_DEV_ENV_ID",
+    "purpose": "development and local cloud-function debugging"
+  },
+  "staging": {
+    "envId": "REPLACE_WITH_STAGING_ENV_ID",
+    "purpose": "migration, permission and rollback rehearsal"
+  },
+  "prod": {
+    "envId": "REPLACE_WITH_PROD_ENV_ID",
+    "purpose": "production; never use for test data"
+  }
+}

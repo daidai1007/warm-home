@@ -1,0 +1,10 @@
+<view class="page role-page">
+  <text class="title">请选择您的身份</text>
+  <text class="subtitle">之后可以在“我的”中重新选择</text>
+  <view class="role-card publisher" data-role="publisher" bindtap="selectRole">
+    <text class="role-icon">👤</text><view><text class="role-title">我需要帮助</text><text class="role-desc">发布服务需求，寻找可靠的邻里帮助</text></view>
+  </view>
+  <view class="role-card receiver" data-role="receiver" bindtap="selectRole">
+    <text class="role-icon">🙋</text><view><text class="role-title">我可以提供帮助</text><text class="role-desc">利用空闲时间，接取附近服务任务</text></view>
+  </view>
+</view>

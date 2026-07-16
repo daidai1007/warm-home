@@ -1,0 +1,8 @@
+<view class="page publish-page">
+  <text class="page-title">发布服务需求</text>
+  <text class="page-subtitle">选择你需要的帮助类型</text>
+  <view wx:for="{{categories}}" wx:key="name" class="category-card">
+    <view class="category-heading"><text class="category-icon">{{item.icon}}</text><text class="category-name">{{item.name}}</text></view>
+    <view class="service-list"><button wx:for="{{item.services}}" wx:for-item="service" wx:key="service" class="service-button" data-service="{{service}}" bindtap="chooseService">{{service}}</button></view>
+  </view>
+</view>

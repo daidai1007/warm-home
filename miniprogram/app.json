@@ -1,0 +1,37 @@
+{
+  "pages": [
+    "pages/index/index",
+    "pages/role/role",
+    "pages/tasks/tasks",
+    "pages/publish/publish",
+    "pages/publish-form/publish-form",
+    "pages/task-detail/task-detail",
+    "pages/my-tasks/my-tasks",
+    "pages/orders/orders",
+    "pages/evaluate/evaluate",
+    "pages/profile/profile",
+    "pages/family/family",
+    "pages/community-settings/community-settings"
+  ],
+  "window": {
+    "navigationBarTitleText": "暖心家服务",
+    "navigationBarBackgroundColor": "#FFF9F1",
+    "navigationBarTextStyle": "black",
+    "backgroundColor": "#FFF9F1"
+  },
+  "tabBar": {
+    "custom": true,
+    "color": "#8A8178",
+    "selectedColor": "#D96C3B",
+    "backgroundColor": "#FFFFFF",
+    "borderStyle": "white",
+    "list": [
+      { "pagePath": "pages/index/index", "text": "首页" },
+      { "pagePath": "pages/tasks/tasks", "text": "任务大厅" },
+      { "pagePath": "pages/my-tasks/my-tasks", "text": "我的接单" },
+      { "pagePath": "pages/publish/publish", "text": "发布" },
+      { "pagePath": "pages/orders/orders", "text": "订单" },
+      { "pagePath": "pages/profile/profile", "text": "我的" }
+    ]
+  }
+}

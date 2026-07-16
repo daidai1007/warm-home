@@ -1,0 +1,1 @@
+<view class="tabbar"><view wx:for="{{tabs}}" wx:key="page" class="tab {{item.active ? 'active' : ''}}" data-page="{{item.page}}" bindtap="switchTab"><text class="tab-icon">{{item.icon}}</text><text class="tab-label">{{item.text}}</text></view></view>

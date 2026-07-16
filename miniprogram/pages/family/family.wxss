@@ -1,0 +1,28 @@
+.family-page { padding-top: calc(88rpx + env(safe-area-inset-top)); padding-bottom: calc(72rpx + env(safe-area-inset-bottom)); }
+.title-section { padding: 8rpx 8rpx 0; }
+.page-title { display: block; font-size: 46rpx; font-weight: 700; letter-spacing: 1rpx; }
+.page-help, .section-help, .empty-help { display: block; color: #8a8178; font-size: 24rpx; line-height: 1.6; }
+.page-help { margin-top: 16rpx; }
+.member-list { margin-top: 40rpx; }
+.member-card { display: flex; align-items: center; min-height: 92rpx; margin-bottom: 20rpx; padding: 28rpx; background: #fff; border: 2rpx solid transparent; border-radius: 24rpx; box-shadow: 0 8rpx 22rpx rgba(93, 67, 45, .05); }
+.member-card.active { border-color: #d96c3b; background: #fff6ef; }
+.member-avatar { flex: 0 0 auto; font-size: 54rpx; }
+.member-main { flex: 1; min-width: 0; margin-left: 22rpx; }
+.member-name, .member-meta { display: block; }
+.member-name { font-size: 31rpx; font-weight: 600; }
+.member-meta { margin-top: 10rpx; color: #8a8178; font-size: 23rpx; }
+.active-label { padding: 8rpx 14rpx; color: #d96c3b; background: #fff; border-radius: 20rpx; font-size: 22rpx; }
+.empty-state { display: flex; align-items: center; margin: 0 4rpx 38rpx; padding: 42rpx 24rpx; background: rgba(255, 255, 255, .72); border: 1rpx dashed #ead8c8; border-radius: 22rpx; text-align: center; }
+.empty-icon, .empty-title, .empty-help { display: block; }
+.empty-icon { font-size: 52rpx; }
+.empty-title { margin-top: 14rpx; color: #554a43; font-size: 28rpx; font-weight: 600; }
+.empty-help { margin-top: 8rpx; }
+.add-card { margin-top: 38rpx; padding: 32rpx 28rpx 30rpx; background: #fff; border-radius: 26rpx; box-shadow: 0 10rpx 28rpx rgba(93, 67, 45, .06); }
+.section-title { display: block; color: #554a43; font-size: 31rpx; font-weight: 600; }
+.section-help { margin-top: 10rpx; }
+.form-field { margin-top: 26rpx; }
+.field-label { display: block; margin-bottom: 12rpx; color: #756b63; font-size: 24rpx; font-weight: 600; }
+.form-input, .picker { box-sizing: border-box; width: 100%; min-height: 76rpx; padding: 20rpx; background: #fffaf5; border: 1rpx solid #f1e4d9; border-radius: 16rpx; color: #342d28; font-size: 26rpx; }
+.picker { display: flex; align-items: center; justify-content: space-between; }
+.picker-arrow { color: #d96c3b; font-size: 30rpx; }
+.primary-button { margin-top: 32rpx; color: #fff; background: #d96c3b; border-radius: 42rpx; font-size: 28rpx; }

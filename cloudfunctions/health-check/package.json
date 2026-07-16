@@ -1,0 +1,10 @@
+{
+  "name": "warm-home-health-check",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Warm Home cloud environment health check",
+  "main": "index.js",
+  "dependencies": {
+    "wx-server-sdk": "^3.0.1"
+  }
+}

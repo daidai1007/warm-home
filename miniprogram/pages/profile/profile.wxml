@@ -1,0 +1,32 @@
+<view class="page profile-page">
+  <view class="profile-title-section"><text class="page-title">我的</text><text class="page-help">管理当前家庭成员和服务信用</text></view>
+  <block wx:if="{{user}}">
+    <view class="identity-card">
+      <view class="identity-main"><text class="avatar">{{displayProfile.avatar}}</text><view class="identity-text"><text class="name">{{displayProfile.name}}</text><text class="user-id">用户ID：{{user.userId}}</text></view></view>
+      <view class="identity-badge">{{roleName}}</view>
+      <view class="identity-meta switchable" bindtap="switchServiceRole"><view><text class="meta-label">当前服务身份</text><text class="meta-help">点击切换发布者或服务者</text></view><view class="meta-value"><text>{{user.currentRole === 'receiver' ? '服务者' : '发布者'}}</text><text class="entry-arrow">›</text></view></view>
+    </view>
+
+    <view class="credit-section">
+      <text class="section-title">信用与服务数据</text>
+      <view wx:if="{{user.currentRole === 'receiver'}}" class="stats-grid">
+        <view class="stat-card"><text class="stat-value">{{credit.completedCount}}</text><text class="stat-label">服务次数</text></view>
+        <view class="stat-card"><text class="stat-value">{{credit.averageRating || '暂无'}}</text><text class="stat-label">平均评分</text></view>
+        <view class="stat-card"><text class="stat-value">{{credit.ratingCount}}</text><text class="stat-label">评价数量</text></view>
+        <view class="stat-card"><text class="stat-value">{{credit.praiseRate}}%</text><text class="stat-label">好评率</text></view>
+      </view>
+      <view wx:if="{{user.currentRole === 'publisher'}}" class="stats-grid">
+        <view class="stat-card"><text class="stat-value">{{publishCount}}</text><text class="stat-label">发布次数</text></view>
+        <view class="stat-card"><text class="stat-value">{{completedOrders}}</text><text class="stat-label">完成订单</text></view>
+      </view>
+    </view>
+
+    <view class="entry-section">
+      <text class="section-title">家庭设置</text>
+      <view class="entry-card" bindtap="manageCommunity"><view><text class="entry-title">社区匹配设置</text><text class="entry-help">设置社区和服务范围，不公开精确住址</text></view><text class="entry-arrow">›</text></view>
+      <view class="entry-card" bindtap="manageFamily"><view><text class="entry-title">家庭成员管理</text><text class="entry-help">绑定父亲、母亲、子女和服务者身份</text></view><text class="entry-arrow">›</text></view>
+      <view class="entry-card" bindtap="exportBackup"><view><text class="entry-title">导出本地备份</text><text class="entry-help">复制当前用户、家庭成员和订单数据</text></view><text class="entry-arrow">›</text></view>
+    </view>
+  </block>
+  <view wx:else class="empty-state"><text class="muted">还没有用户身份</text><button class="switch-button" bindtap="manageFamily">创建家庭成员</button></view>
+</view>

@@ -1,0 +1,7 @@
+<view class="page community-settings-page">
+  <view class="title-section"><text class="page-title">社区匹配设置</text><text class="page-help">只用于任务推荐，不公开精确住址。</text></view>
+  <view class="settings-card">
+    <view class="form-field"><text class="field-label">所在社区</text><input class="settings-input" placeholder="请输入所在社区" value="{{community}}" bindinput="onCommunityInput" /><button class="settings-button" bindtap="saveCommunity">保存社区</button></view>
+    <view wx:if="{{user.currentRole === 'receiver'}}" class="form-field"><text class="field-label">服务范围</text><input class="settings-input" type="digit" placeholder="服务半径（公里）" value="{{serviceRadiusKm}}" bindinput="onRadiusInput" /><button class="settings-button" bindtap="saveServiceRadius">保存服务范围</button></view>
+  </view>
+</view>

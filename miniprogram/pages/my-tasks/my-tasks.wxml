@@ -1,0 +1,12 @@
+<view class="page my-tasks-page">
+  <text class="page-title">我的接单</text>
+  <view wx:if="{{tasks.length === 0}}" class="empty-state"><text class="empty-icon">🤝</text><text class="muted">还没有已接受的任务</text></view>
+  <view wx:else>
+    <view wx:for="{{tasks}}" wx:key="id" class="accepted-card">
+      <view class="task-header"><text class="task-type">{{item.serviceType}}</text><text class="status">{{item.statusLabel}}</text></view>
+      <text class="task-line">时间：{{item.time}}</text><text class="task-line">地点：{{item.location}}</text>
+      <button wx:if="{{item.status === 'accepted'}}" class="action-button" data-id="{{item.id}}" bindtap="startService">开始服务</button>
+      <button wx:if="{{item.status === 'servicing'}}" class="action-button complete" data-id="{{item.id}}" bindtap="completeService">完成服务</button>
+    </view>
+  </view>
+</view>

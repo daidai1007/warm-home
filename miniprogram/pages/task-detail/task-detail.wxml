@@ -1,0 +1,18 @@
+<view class="page detail-page">
+  <view wx:if="{{task}}">
+    <text class="page-title">任务详情</text>
+    <view class="detail-card">
+      <text class="detail-type">{{task.serviceType}}</text>
+      <text class="detail-line">服务时间：{{task.time}}</text>
+      <text class="detail-line">服务社区：{{task.community || '社区未设置'}}</text>
+      <text wx:if="{{task.status !== 'pending'}}" class="detail-line">服务地点：{{task.location}}</text>
+      <text wx:else class="detail-line privacy-line">详细地点将在接单后确认</text>
+      <text class="detail-line">预算价格：¥{{task.price}}</text>
+      <text class="detail-label">服务描述</text>
+      <text class="detail-description">{{task.description}}</text>
+    </view>
+    <button wx:if="{{task.status === 'pending'}}" class="primary-button accept-button" bindtap="acceptTask">立即接单</button>
+    <view wx:else class="accepted-note">该任务已被接单</view>
+  </view>
+  <view wx:else class="empty-state"><text class="muted">任务不存在或已被删除</text></view>
+</view>

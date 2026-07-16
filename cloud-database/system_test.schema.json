@@ -1,0 +1,14 @@
+{
+  "collection": "system_test",
+  "purpose": "WARM-HOME-007.7 cloud connectivity check",
+  "documents": {
+    "health-check": {
+      "name": "health-check",
+      "status": "ok",
+      "checkedAt": "ISO-8601 string",
+      "updatedAt": "server date"
+    }
+  },
+  "writePolicy": "Only the health-check cloud function may write this collection",
+  "retention": "Test data only; clear before production use"
+}

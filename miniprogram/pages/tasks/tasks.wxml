@@ -1,0 +1,15 @@
+<view class="page tasks-page">
+  <text class="page-title">任务大厅</text>
+  <text class="page-subtitle">{{community ? '当前服务社区：' + community : '设置社区后可优先查看附近任务'}}</text>
+  <view wx:if="{{tasks.length === 0}}" class="empty-state"><text class="empty-icon">🛶</text><text class="muted">暂时没有待接单任务</text></view>
+  <view wx:else>
+    <view wx:for="{{tasks}}" wx:key="id" class="task-card" data-id="{{item.id}}" bindtap="openTask">
+      <view class="task-header"><text class="task-type">{{item.serviceType}}</text><text class="price">¥{{item.price}}</text></view>
+      <text class="task-line">服务时间：{{item.time}}</text>
+      <text class="task-line">服务社区：{{item.community || '社区未设置'}}</text>
+      <text class="task-desc">{{item.description}}</text>
+      <text class="task-match {{item.outOfRange ? 'out-of-range' : ''}}">{{item.matchLabel}}</text>
+      <text class="task-status">待接单 · 查看详情</text>
+    </view>
+  </view>
+</view>

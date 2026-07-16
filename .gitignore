@@ -1,0 +1,14 @@
+# WeChat local configuration
+project.private.config.json
+*.private.json
+
+# Local tooling and generated files
+node_modules/
+cloudfunctions/**/node_modules/
+.DS_Store
+*.log
+*.local
+
+# Local test/export data
+*.backup.json
+*.export.json

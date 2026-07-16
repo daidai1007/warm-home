@@ -1,0 +1,39 @@
+<view class="page family-page">
+  <view class="title-section">
+    <text class="page-title">家庭成员</text>
+    <text class="page-help">每位成员绑定固定身份，切换成员即可使用对应功能。</text>
+  </view>
+
+  <view class="member-list">
+    <view wx:for="{{members}}" wx:key="memberId" class="member-card {{item.memberId === activeMemberId ? 'active' : ''}}" data-id="{{item.memberId}}" bindtap="selectMember">
+      <text class="member-avatar">{{item.avatar}}</text>
+      <view class="member-main"><text class="member-name">{{item.name}}</text><text class="member-meta">{{item.familyRole === 'provider' ? '服务者 · 接单' : item.familyRole === 'father' ? '父亲 · 发布需求' : item.familyRole === 'mother' ? '母亲 · 发布需求' : '子女 · 发布需求'}}</text></view>
+      <text wx:if="{{item.memberId === activeMemberId}}" class="active-label">当前</text>
+    </view>
+    <view wx:if="{{!members.length}}" class="empty-state">
+      <text class="empty-icon">👪</text>
+      <text class="empty-title">还没有家庭成员</text>
+      <text class="empty-help">添加后即可为家人绑定固定身份。</text>
+    </view>
+  </view>
+
+  <view class="add-card">
+    <text class="section-title">添加家庭成员</text>
+    <text class="section-help">信息仅保存在本机，家庭成员之间共享本地订单。</text>
+    <view class="form-field">
+      <text class="field-label">姓名</text>
+      <input class="form-input" placeholder="例如：爸爸" value="{{form.name}}" data-field="name" bindinput="updateField" />
+    </view>
+    <view class="form-field">
+      <text class="field-label">手机号</text>
+      <input class="form-input" placeholder="可选，用于家庭备注" value="{{form.phone}}" data-field="phone" bindinput="updateField" />
+    </view>
+    <view class="form-field">
+      <text class="field-label">成员身份</text>
+      <picker mode="selector" range="{{familyRoleOptions}}" range-key="label" value="{{familyRoleIndex}}" bindchange="onFamilyRoleChange">
+        <view class="picker">{{familyRoleOptions[familyRoleIndex].label}}<text class="picker-arrow">⌄</text></view>
+      </picker>
+    </view>
+    <button class="primary-button" bindtap="addMember">保存成员</button>
+  </view>
+</view>
